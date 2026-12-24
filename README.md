@@ -1,3 +1,1 @@
-# EAGeofeed1
-GEOIP Feed
 159.153.100.0/24,GB,GB-WAR,Leamington SPa,CV32 5DY
